@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight=".7">
+
+        <include layout="@layout/item_topper"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".19"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".18"/>
+
+        <TextView
+            android:text="CHOOSE SCANNING OPTIONS"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:textSize="22sp"
+            android:background="@drawable/gradient_back"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".15">
+
+        </TextView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:weightSum="4.5"
+        android:paddingTop="50dp"
+        android:paddingBottom="40dp"
+        android:layout_weight="1.5">
+
+        <TextView
+            android:id="@+id/txt_audit_external_audit"
+            android:text="External Audit"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:paddingStart="10dp"
+            android:textSize="22sp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"
+            android:background="@drawable/gradient_back_round"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".8">
+
+        </TextView>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".4">
+
+        </View>
+
+        <TextView
+            android:text="INTERNAL AUDIT"
+            android:id="@+id/txt_audit_internal_audit"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:textSize="22sp"
+            android:paddingStart="10dp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"
+            android:background="@drawable/gradient_back_round"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".8">
+
+        </TextView>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".4">
+
+        </View>
+
+        <TextView
+            android:text="External Audit(100% asset audit)"
+            android:textColor="@color/white"
+            android:textAllCaps="true"
+            android:gravity="center_vertical"
+            android:textSize="22sp"
+            android:id="@+id/txt_audit_external_audit_100"
+            android:paddingStart="10dp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"
+            android:background="@drawable/gradient_back_round"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".8">
+
+        </TextView>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".4">
+
+        </View>
+
+        <TextView
+            android:text="CHECK BY DEPT/OTHERS"
+            android:textColor="@color/white"
+            android:gravity="center_vertical"
+            android:textSize="22sp"
+            android:id="@+id/txt_audit_check_by_dept"
+            android:paddingStart="10dp"
+            android:layout_marginStart="25dp"
+            android:layout_marginEnd="25dp"
+            android:background="@drawable/gradient_back_round"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".8">
+
+        </TextView>
+
+    </LinearLayout>
+
+    <include
+        layout="@layout/item_genarel_auto"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight=".2">
+
+    </include>
+
+</LinearLayout>

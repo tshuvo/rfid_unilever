@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".view.HomeActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:layout_weight=".7">
+
+        <include
+            layout="@layout/item_topper"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight=".5">
+
+        </include>
+
+        <ImageView
+            android:id="@+id/img_back"
+            android:src="@drawable/home_blur"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+        </ImageView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:layout_weight="1.9">
+
+        <LinearLayout
+            android:id="@+id/ll_scanner"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_margin="8dp"
+            android:layout_weight="1">
+
+            <ImageView
+                android:background="@drawable/edittext_round_back"
+                android:padding="10dp"
+                android:src="@drawable/scanner"
+                android:layout_margin="5dp"
+                android:layout_weight=".6"
+                android:layout_width="0dp"
+                android:layout_height="match_parent">
+
+            </ImageView>
+
+            <TextView
+
+                android:layout_margin="5dp"
+                android:background="@drawable/gradient_back_round"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:text="SCANNER"
+                android:gravity="center_vertical"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.5">
+
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_margin="8dp"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <ImageView
+                android:background="@drawable/edittext_round_back"
+                android:padding="10dp"
+                android:src="@drawable/inventory"
+                android:layout_margin="5dp"
+                android:layout_weight=".6"
+                android:layout_width="0dp"
+                android:layout_height="match_parent">
+
+            </ImageView>
+
+            <TextView
+                android:layout_margin="5dp"
+                android:background="@drawable/gradient_back_round"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:text="INVENTORY"
+                android:gravity="center_vertical"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.5">
+
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_margin="8dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <ImageView
+                android:background="@drawable/edittext_round_back"
+                android:padding="10dp"
+                android:src="@drawable/locator"
+                android:layout_margin="5dp"
+                android:layout_weight=".6"
+                android:layout_width="0dp"
+                android:layout_height="match_parent">
+
+            </ImageView>
+
+            <TextView
+                android:layout_margin="5dp"
+                android:background="@drawable/gradient_back_round"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:text="TAG LOCATOR"
+                android:gravity="center_vertical"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.5">
+
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_margin="8dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <ImageView
+                android:background="@drawable/edittext_round_back"
+                android:padding="10dp"
+                android:src="@drawable/settings"
+                android:layout_margin="5dp"
+                android:layout_weight=".6"
+                android:layout_width="0dp"
+                android:layout_height="match_parent">
+
+            </ImageView>
+
+            <TextView
+                android:layout_margin="5dp"
+                android:background="@drawable/gradient_back_round"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:text="SETTING"
+                android:gravity="center_vertical"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.5">
+
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+           <include
+
+               layout="@layout/item_genarel_auto"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

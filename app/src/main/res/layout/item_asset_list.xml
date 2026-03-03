@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_50sdp">
+
+    <TextView
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:background="@drawable/list_with_black_border"
+        android:text="Sap ID"
+        android:id="@+id/sap_id_text_view"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+    </TextView>
+
+    <TextView
+        android:gravity="center"
+        android:id="@+id/sn_text_view"
+        android:background="@drawable/list_with_black_border"
+        android:textColor="@color/black"
+        android:text="SN"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight=".3">
+
+    </TextView>
+
+    <TextView
+        android:gravity="center"
+        android:id="@+id/asset_name_text_view"
+        android:background="@drawable/list_with_black_border"
+        android:textColor="@color/black"
+        android:text="Asst. Name"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.5">
+
+    </TextView>
+
+    <TextView
+        android:background="@drawable/list_with_black_border"
+        android:gravity="center"
+        android:id="@+id/asset_loc_text_view"
+        android:textColor="@color/black"
+        android:text="Asst. Loc"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.2">
+
+    </TextView>
+
+    <TextView
+        android:background="@drawable/list_with_black_border"
+        android:gravity="center"
+        android:id="@+id/rfid_tag_text_view"
+        android:textColor="@color/black"
+        android:text="RFID Tag"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.4">
+
+    </TextView>
+</LinearLayout>
